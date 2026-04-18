@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100vw;
+            background-color: antiquewhite;
+            flex-wrap: wrap;
+        }
+
+        .header {
+            height: 10%;
+            width: 100%vw;
+            display: flex;
+            background-color: brown;
+            justify-content: space-between;
+
+        }
+
+        .logocontainer {
+            display: flex;
+            object-fit: cover;
+            object-position: top;
+            padding-left: 50px;
+        }
+
+        img {
+
+            border-radius: 80%;
+            padding: 5px;
+        }
+ 
+       #nav {
+            display: flex;
+            height: 100%;
+            width: 30%;
+            justify-content: center;
+            gap: 8px;
+            list-style: none;
+            align-items: center;
+        }
+        
+
+        a {
+            font-size: 1.3rem;
+            padding: 5px;
+            text-decoration: none;
+            color: black;
+
+        }
+
+        #hero {
+            height: 650px;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url(https://tse2.mm.bing.net/th/id/OIP.PtRwHX-XhuoMfTxlIVDjEwHaEK?pid=Api&P=0&h=180);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        #herosection {
+            display: flex;
+            color: white;
+            gap: 20px;
+            text-align: center;
+            padding-top: 100px;
+            flex-direction: column;
+        }
+
+        #herosection h2 {
+            font-size: 3rem;
+        }
+         #herosection h2 span {
+         display: inline-block;
+         animation: autoRotate 1s linear infinite;
+         }
+
+
+        #herosection p {
+            font-size: 2rem;
+            text-align: justify;
+            padding: 30px;
+        }
+
+        #aboutus{
+            height: 500px;
+            width: 100%;
+            background-color: #7a6767;
+        }
+
+        h1{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3.5rem;
+            padding-top: 60px;
+        }
+        h1:hover{
+            color: white;
+        }
+       #aboutus p{
+            font-size: 1.8rem;
+            padding: 50px;
+        }
+        p:hover{
+            color: white;
+        }
+
+        #Project{
+            height: 500px;
+            width: 100%;
+            background-color: #948b8b;
+        }
+         #Project p{
+            padding: 20px 20px 20px 60px; 
+            font-size: 1.8rem;
+         }
+
+       
+        /* *******************media query***************************** */
+        @media (min-width:320px) and (max-width:479px){
+         
+            #aboutus p{
+                font-size: 1rem;
+            }
+             #Project p{
+            padding: 20px 20px 20px 60px; 
+            font-size: 1.1rem;
+         }
+        }
+         @media (min-width:480px) and (max-width:767px){
+             #aboutus p{
+                font-size: 1.3rem;
+            }
+             #Project p{
+            padding: 20px 20px 20px 60px; 
+            font-size: 1.5rem;
+         }
+        }
+         @media (min-width:320px) and (max-width:1023px){
+             a {
+           display: none;
+             }
+            #hero {
+            height: 650px;
+           height: auto;
+        }
+
+        
+        }
+         @media (min-width:768px) and (max-width:1200px){
+              #aboutus p{
+                font-size: 1.8rem;
+            }
+        }
+
+
+        @keyframes autoRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(20deg);
+    }
+}
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logocontainer">
+                <img src="./ChatGPT Image Apr 15, 2026, 03_11_57 PM.png" alt="img">
+            </div>
+            <div id="nav">
+                <a href="#hero">Home</a>
+                <a href="#aboutus">About Me</a>
+                <a href="#Project">Project</a>
+                <a href="#">Certificate</a>
+            </div>
+        </div>
+        <div>
+            <main>
+                <section id="hero">
+                    <div id="herosection">
+                        <h2>Hello I am <span>👋</span></h2>
+                        <h2>TOMESHWAR KUMAR</h2>
+                        <P>I dedicated and creative individual who has a strong interest in technology, innovation, and
+                            continuous learning. He believes in improving his skills through practical experience and
+                            real-world projects.</P>
+                    </div>
+                </section>
+
+                <section id="aboutus">
+                    <h1>About Me</h1>
+                     <p>Hello! I am Tomeshwar Kumar from Raipur C.G. I am a passionate learner and an enthusiastic individual who is always eager to explore new ideas and technologies. I have a strong interest in web development, especially in designing responsive and user-friendly websites using HTML and CSS.I enjoy creating creative projects such as e-commerce websites and continuously work on improving my skills in front-end development. I believe in learning by doing, and I regularly practice coding to enhance my knowledge and problem-solving abilities.Apart from technical skills.</p>
+                </section>
+
+              <section id ="Project">
+        <h1>Project</h1>
+       <p> Project:- Full Stack Web Technologies.</p>
+       <p>Technologies:- HTML, CSS, JavaScript, Angular.</p>
+       <p>Description:- Developed a full stack web application with responsive.</p>
+       <p>Role:- Designed frontend.</p>
+    </section>
+
+    
+       
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>
